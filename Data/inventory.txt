@@ -1,0 +1,12 @@
+T-Shirt,M,White,12.99,50
+T-Shirt,L,Black,12.99,40
+Jeans,32,Blue,39.99,25
+Jeans,30,Black,39.99,20
+Hoodie,XL,Grey,29.99,8
+Polo Shirt,M,Red,19.99,15
+Dress,S,Floral,34.99,3
+Cargo Pants,34,Khaki,27.99,12
+Jacket,L,Navy,59.99,5
+Sneakers,42,White,49.99,2
+Cap,ONE,Black,9.99,60
+Socks 3-pack,ONE,Mixed,5.99,80
